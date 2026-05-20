@@ -3576,7 +3576,6 @@ Landroid/net/connectivity/com/android/org/conscrypt/net/flags/CustomFeatureFlags
 Landroid/net/connectivity/com/android/org/conscrypt/net/flags/CustomFeatureFlags$$ExternalSyntheticLambda1;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/net/connectivity/com/android/org/conscrypt/net/flags/CustomFeatureFlags$$ExternalSyntheticLambda2;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/net/connectivity/com/android/org/conscrypt/net/flags/CustomFeatureFlags$$ExternalSyntheticLambda3;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
-Landroid/net/connectivity/com/android/org/conscrypt/net/flags/CustomFeatureFlags$$ExternalSyntheticLambda4;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/net/dns/HttpsEndpoint;->getHttpsRecords()Ljava/util/List;,public-api,sdk,system-api,test-api
 Landroid/net/dns/HttpsEndpoint;->getIpAddresses()Ljava/util/List;,public-api,sdk,system-api,test-api
 Landroid/net/dns/HttpsRecord;->DEFAULT_ALPN_ID:Ljava/lang/String;,public-api,sdk,system-api,test-api
@@ -3611,7 +3610,6 @@ Landroid/net/http/BidirectionalStream;->STREAM_PRIORITY_LOWEST:I,public-api,sdk,
 Landroid/net/http/BidirectionalStream;->STREAM_PRIORITY_MEDIUM:I,public-api,sdk,system-api,test-api
 Landroid/net/http/BidirectionalStream;->cancel()V,public-api,sdk,system-api,test-api
 Landroid/net/http/BidirectionalStream;->flush()V,public-api,sdk,system-api,test-api
-Landroid/net/http/BidirectionalStream;->getFinishedRequestTimings()Landroid/net/http/FinishedRequestTimings;,public-api,sdk,system-api,test-api
 Landroid/net/http/BidirectionalStream;->getHeaders()Landroid/net/http/HeaderBlock;,public-api,sdk,system-api,test-api
 Landroid/net/http/BidirectionalStream;->getHttpMethod()Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/net/http/BidirectionalStream;->getPriority()I,public-api,sdk,system-api,test-api
@@ -3647,7 +3645,6 @@ Landroid/net/http/BidirectionalStreamBuilderWrapper;->setTrafficStatsTag(I)Landr
 Landroid/net/http/BidirectionalStreamBuilderWrapper;->setTrafficStatsUid(I)Landroid/net/http/BidirectionalStream$Builder;,public-api,sdk,system-api,test-api
 Landroid/net/http/BidirectionalStreamWrapper;->cancel()V,public-api,sdk,system-api,test-api
 Landroid/net/http/BidirectionalStreamWrapper;->flush()V,public-api,sdk,system-api,test-api
-Landroid/net/http/BidirectionalStreamWrapper;->getFinishedRequestTimings()Landroid/net/http/FinishedRequestTimings;,public-api,sdk,system-api,test-api
 Landroid/net/http/BidirectionalStreamWrapper;->getHeaders()Landroid/net/http/HeaderBlock;,public-api,sdk,system-api,test-api
 Landroid/net/http/BidirectionalStreamWrapper;->getHttpMethod()Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/net/http/BidirectionalStreamWrapper;->getPriority()I,public-api,sdk,system-api,test-api
@@ -3705,19 +3702,6 @@ Landroid/net/http/DnsOptions;->getPreestablishConnectionsToStaleDnsResults()I,pu
 Landroid/net/http/DnsOptions;->getStaleDns()I,public-api,sdk,system-api,test-api
 Landroid/net/http/DnsOptions;->getStaleDnsOptions()Landroid/net/http/DnsOptions$StaleDnsOptions;,public-api,sdk,system-api,test-api
 Landroid/net/http/DnsOptions;->getUseHttpStackDnsResolver()I,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getConnectingEnd()Ljava/time/Instant;,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getConnectingStart()Ljava/time/Instant;,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getDnsEnd()Ljava/time/Instant;,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getDnsStart()Ljava/time/Instant;,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getReceivedByteCount()J,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getRequestEnd()Ljava/time/Instant;,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getRequestStart()Ljava/time/Instant;,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getSendingEnd()Ljava/time/Instant;,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getSendingStart()Ljava/time/Instant;,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getSentByteCount()J,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getTlsHandshakeEnd()Ljava/time/Instant;,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->getTlsHandshakeStart()Ljava/time/Instant;,public-api,sdk,system-api,test-api
-Landroid/net/http/FinishedRequestTimings;->wasSocketReused()Z,public-api,sdk,system-api,test-api
 Landroid/net/http/HeaderBlock;-><init>()V,public-api,sdk,system-api,test-api
 Landroid/net/http/HeaderBlock;->getAsList()Ljava/util/List;,public-api,sdk,system-api,test-api
 Landroid/net/http/HeaderBlock;->getAsMap()Ljava/util/Map;,public-api,sdk,system-api,test-api
@@ -3851,7 +3835,6 @@ Landroid/net/http/UrlRequest;->REQUEST_PRIORITY_LOWEST:I,public-api,sdk,system-a
 Landroid/net/http/UrlRequest;->REQUEST_PRIORITY_MEDIUM:I,public-api,sdk,system-api,test-api
 Landroid/net/http/UrlRequest;->cancel()V,public-api,sdk,system-api,test-api
 Landroid/net/http/UrlRequest;->followRedirect()V,public-api,sdk,system-api,test-api
-Landroid/net/http/UrlRequest;->getFinishedRequestTimings()Landroid/net/http/FinishedRequestTimings;,public-api,sdk,system-api,test-api
 Landroid/net/http/UrlRequest;->getHeaders()Landroid/net/http/HeaderBlock;,public-api,sdk,system-api,test-api
 Landroid/net/http/UrlRequest;->getHttpMethod()Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/net/http/UrlRequest;->getPriority()I,public-api,sdk,system-api,test-api
@@ -3891,7 +3874,6 @@ Landroid/net/http/UrlRequestBuilderWrapper;->setTrafficStatsUid(I)Landroid/net/h
 Landroid/net/http/UrlRequestBuilderWrapper;->setUploadDataProvider(Landroid/net/http/UploadDataProvider;Ljava/util/concurrent/Executor;)Landroid/net/http/UrlRequest$Builder;,public-api,sdk,system-api,test-api
 Landroid/net/http/UrlRequestWrapper;->cancel()V,public-api,sdk,system-api,test-api
 Landroid/net/http/UrlRequestWrapper;->followRedirect()V,public-api,sdk,system-api,test-api
-Landroid/net/http/UrlRequestWrapper;->getFinishedRequestTimings()Landroid/net/http/FinishedRequestTimings;,public-api,sdk,system-api,test-api
 Landroid/net/http/UrlRequestWrapper;->getHeaders()Landroid/net/http/HeaderBlock;,public-api,sdk,system-api,test-api
 Landroid/net/http/UrlRequestWrapper;->getHttpMethod()Ljava/lang/String;,public-api,sdk,system-api,test-api
 Landroid/net/http/UrlRequestWrapper;->getPriority()I,public-api,sdk,system-api,test-api
