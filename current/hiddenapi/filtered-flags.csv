@@ -3672,6 +3672,7 @@ Landroid/net/connectivity/com/android/org/conscrypt/net/flags/CustomFeatureFlags
 Landroid/net/connectivity/com/android/org/conscrypt/net/flags/CustomFeatureFlags$$ExternalSyntheticLambda2;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/net/connectivity/com/android/org/conscrypt/net/flags/CustomFeatureFlags$$ExternalSyntheticLambda3;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/net/connectivity/com/android/org/conscrypt/net/flags/CustomFeatureFlags$$ExternalSyntheticLambda4;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
+Landroid/net/connectivity/com/android/org/conscrypt/net/flags/CustomFeatureFlags$$ExternalSyntheticLambda5;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,sdk,system-api,test-api
 Landroid/net/dns/HttpsEndpoint;->getHttpsRecords()Ljava/util/List;,public-api,sdk,system-api,test-api
 Landroid/net/dns/HttpsEndpoint;->getIpAddresses()Ljava/util/List;,public-api,sdk,system-api,test-api
 Landroid/net/dns/HttpsRecord;->DEFAULT_ALPN_ID:Ljava/lang/String;,public-api,sdk,system-api,test-api
